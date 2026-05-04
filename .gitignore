@@ -1,0 +1,48 @@
+# Backup mlapp versions
+*.mlapp.bak*
+*backup*.mlapp
+*before_*.mlapp
+*broken*.mlapp
+*_0823.mlapp
+*_v2_*.mlapp
+*GoodVersion.mlapp
+GPRCompactionTool_FHWA.mlapp
+GPRCompactionTool_FHWA_extracted.*
+zifwgBHY
+
+# MATLAB autosave
+*.asv
+
+# Temp extraction/verification folders
+extracted_mlapp/
+mlapp_compare/
+mlapp_unzip_temp/
+verify_*/
+GPRCompactionTool3/
+GPRCompactionTool3_resources/
+GPR Compaction Tool/
+
+# IDE folders
+.idea/
+.vs/
+.claude/
+
+# MATLAB binary workspace
+matlab.mat
+
+# Generated output files
+DensityProgression.csv
+Heatmap.png
+Left.png
+Middle.png
+Right.png
+section1_*
+rename_files.m
+
+# Example/test data folders (large)
+SMAExample/
+SMAExampleSection2/
+ExampleFiles/
+ExampleFiles2025/
+Kankakee/
+SouthHolland/
